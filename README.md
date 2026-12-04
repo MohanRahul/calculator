@@ -19,15 +19,23 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
-1. index.html
+### 1. index.html
 HTML
+
 <!DOCTYPE html>
+
 <html>
+  
 <head>
+  
 <title>Simple Calculator</title>
+  
 <link rel="stylesheet" href="style.css">
+
 </head>
+  
 <body>
+  
  
 <div class="calculator">
  
@@ -74,47 +82,85 @@ HTML
 <script src="script.js"></script>
  
 </body>
+  
 </html>
-2. style.css
+
+### 2. style.css
 CSS
-body{
+
+body
+{
+
 font-family:Arial, sans-serif;
+
 display:flex;
+
+
 justify-content:center;
+
 align-items:center;
+
 height:100vh;
+
 background-color:#f0f0f0;
+
 }
  
-.calculator{
+.calculator
+{
+
 background-color:#333;
+
 padding:20px;
+
 border-radius:10px;
+
 width:250px;
+
 }
  
-#display{
+#display
+
+{
 width:100%;
+
 height:50px;
+
 font-size:24px;
+
 text-align:right;
+
 margin-bottom:10px;
+
 }
  
-.buttons{
+.buttons
+
+
 display:grid;
+
 grid-template-columns:repeat(4,1fr);
+
 gap:5px;
 }
+
  
-button{
+button
+{
+
 padding:15px;
+
 font-size:18px;
+
 cursor:pointer;
 }
- 
-3. script.js
+
+  
+### script.js
+
+ 
 JavaScript
+
 function appendValue(value)
 {
 document.getElementById("display").value += value;
@@ -128,15 +174,18 @@ document.getElementById("display").value = "";
 function calculate()
 {
 let expression =
+
 document.getElementById("display").value;
  
 let result = eval(expression);
  
-document.getElementById("display").value =
+document.getElementById("display").value = 
+
 result;
 }
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/1e610380-0ca4-4cc9-b674-e27e912030b7" />
 
 
 ## RESULT
