@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date: 4.12.2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -19,7 +19,122 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
-
+1. index.html
+HTML
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<div class="calculator">
+ 
+<input type="text" id="display" readonly>
+ 
+<div class="buttons">
+ 
+<button onclick="clearDisplay()">C</button>
+ 
+<button onclick="appendValue('/')">/</button>
+ 
+<button onclick="appendValue('*')">*</button>
+ 
+<button onclick="appendValue('-')">-</button>
+ 
+<button onclick="appendValue('7')">7</button>
+ 
+<button onclick="appendValue('8')">8</button>
+ 
+<button onclick="appendValue('9')">9</button>
+ 
+<button onclick="appendValue('+')">+</button>
+ 
+<button onclick="appendValue('4')">4</button>
+ 
+<button onclick="appendValue('5')">5</button>
+ 
+<button onclick="appendValue('6')">6</button>
+ 
+<button onclick="calculate()">=</button>
+ 
+<button onclick="appendValue('1')">1</button>
+ 
+<button onclick="appendValue('2')">2</button>
+ 
+<button onclick="appendValue('3')">3</button>
+ 
+<button onclick="appendValue('0')">0</button>
+ 
+</div>
+ 
+</div>
+ 
+<script src="script.js"></script>
+ 
+</body>
+</html>
+2. style.css
+CSS
+body{
+font-family:Arial, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background-color:#f0f0f0;
+}
+ 
+.calculator{
+background-color:#333;
+padding:20px;
+border-radius:10px;
+width:250px;
+}
+ 
+#display{
+width:100%;
+height:50px;
+font-size:24px;
+text-align:right;
+margin-bottom:10px;
+}
+ 
+.buttons{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:5px;
+}
+ 
+button{
+padding:15px;
+font-size:18px;
+cursor:pointer;
+}
+ 
+3. script.js
+JavaScript
+function appendValue(value)
+{
+document.getElementById("display").value += value;
+}
+ 
+function clearDisplay()
+{
+document.getElementById("display").value = "";
+}
+ 
+function calculate()
+{
+let expression =
+document.getElementById("display").value;
+ 
+let result = eval(expression);
+ 
+document.getElementById("display").value =
+result;
+}
 
 ## OUTPUT
 
